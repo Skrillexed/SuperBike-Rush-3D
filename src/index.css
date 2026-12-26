@@ -1,0 +1,84 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    background-color: #050507;
+    color: #f4f4f6;
+    font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+    -webkit-user-select: none;
+    user-select: none;
+    -webkit-touch-callout: none;
+    overscroll-behavior: none;
+    touch-action: none;
+  }
+}
+
+.rush-scroll {
+  touch-action: pan-y;
+}
+
+.font-display {
+  font-family: 'Chakra Petch', system-ui, sans-serif;
+}
+
+.font-gauge {
+  font-family: 'Oxanium', ui-monospace, monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom sleek range sliders for Settings & Garage */
+input[type='range'].rush-slider {
+  -webkit-appearance: none;
+  appearance: none;
+  height: 4px;
+  border-radius: 9999px;
+  background: rgba(255, 255, 255, 0.16);
+  outline: none;
+}
+
+input[type='range'].rush-slider::-webkit-slider-thumb {
+  -webkit-appearance: none;
+  appearance: none;
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #ef4444;
+  border: 2px solid #ffffff;
+  cursor: pointer;
+  transition: transform 120ms ease;
+}
+
+input[type='range'].rush-slider::-webkit-slider-thumb:hover {
+  transform: scale(1.15);
+}
+
+input[type='range'].rush-slider::-moz-range-thumb {
+  width: 16px;
+  height: 16px;
+  border-radius: 9999px;
+  background: #ef4444;
+  border: 2px solid #ffffff;
+  cursor: pointer;
+}
+
+/* Subtle custom scrollbar for modals on smaller viewports */
+.rush-scroll::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+.rush-scroll::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.rush-scroll::-webkit-scrollbar-thumb {
+  background: rgba(239, 68, 68, 0.55);
+  border-radius: 9999px;
+}

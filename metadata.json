@@ -1,0 +1,6 @@
+{
+  "name": "SUPERBIKE RUSH 3D",
+  "description": "Realistic 3D superbike simulator featuring six superbikes, rider customization, first-person cockpit riding, horizontal analog steering, AI traffic, and five scenic environments.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
